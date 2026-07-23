@@ -1,6 +1,6 @@
 # First PR Practice
 
-A tiny practice project for makeing my first GitHub pull request.
+A tiny practice project for making my first GitHub pull request.
 
 ## What's here
 
